@@ -6,8 +6,8 @@
   "source": "github-actions",
   "events": {
     "new": 0,
-    "changed": 12,
-    "suspectedClosed": 0,
+    "changed": 2,
+    "suspectedClosed": 1,
     "closed": 0
   }
 }
