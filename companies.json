@@ -958,11 +958,11 @@
     "n": "赛诺菲",
     "type": "外企药企",
     "industry": "生物制药",
-    "recruit": "校招",
+    "recruit": "实习",
     "target": "2027届",
-    "city": "北京",
+    "city": "上海",
     "roles": [
-      "SC RD Clinical Science Supervisor Lanzhou"
+      "Vx-MKT Intern-Shanghai"
     ],
     "link": "https://jobs.sanofi.cn/zh-hans/china",
     "notice": "",
@@ -982,9 +982,9 @@
       "industry": "生物制药",
       "recruit": "校招",
       "target": "2027届",
-      "city": "杭州",
+      "city": "北京",
       "roles": [
-        "糖尿病事业部-医学信息沟通代表-杭州"
+        "SC RD Clinical Science Supervisor Lanzhou"
       ],
       "link": "https://jobs.sanofi.cn/zh-hans/china",
       "notice": "",
@@ -1020,27 +1020,7 @@
     "lastVerifiedAt": "2026-12-16",
     "firstSeen": "2026-12-16",
     "credibility": "verified",
-    "_prev": {
-      "n": "IQVIA艾昆纬",
-      "type": "CRO/咨询",
-      "industry": "临床研发/咨询",
-      "recruit": "校招",
-      "target": "2027届",
-      "city": null,
-      "roles": [],
-      "link": "https://careersite.tupu360.com/iqvia",
-      "notice": "规则解析未抽取到岗位明细，待 AI/人工核验",
-      "source": "tupu360",
-      "update": "2026-12-15",
-      "deadline": null,
-      "status": "待核验",
-      "progress": "",
-      "sourceUrl": "https://careersite.tupu360.com/iqvia",
-      "sourceType": "tupu360",
-      "lastVerifiedAt": "2026-12-15",
-      "firstSeen": "2026-12-15",
-      "credibility": "verified"
-    }
+    "_prev": null
   },
   {
     "n": "辉瑞",
@@ -1062,38 +1042,18 @@
     "lastVerifiedAt": "2026-12-16",
     "firstSeen": "2026-12-16",
     "credibility": "verified",
-    "_prev": {
-      "n": "辉瑞",
-      "type": "外企药企",
-      "industry": "创新药/疫苗",
-      "recruit": "校招",
-      "target": "2027届",
-      "city": null,
-      "roles": [],
-      "link": "https://pfizer.com.cn/zh-hans/careers-cn",
-      "notice": "规则解析未抽取到岗位明细，待 AI/人工核验",
-      "source": "generic",
-      "update": "2026-12-15",
-      "deadline": null,
-      "status": "待核验",
-      "progress": "",
-      "sourceUrl": "https://pfizer.com.cn/zh-hans/careers-cn",
-      "sourceType": "generic",
-      "lastVerifiedAt": "2026-12-15",
-      "firstSeen": "2026-12-15",
-      "credibility": "verified"
-    }
+    "_prev": null
   },
   {
     "n": "罗氏",
     "type": "外企药企",
     "industry": "制药/诊断",
-    "recruit": "实习",
+    "recruit": "校招",
     "target": "2027届",
     "city": null,
     "roles": [],
     "link": "https://careers.roche.com/global/en",
-    "notice": "页面仅提及学徒、实习或项目等学生与毕业生机会，未列出具体岗位名称、城市或截止日期",
+    "notice": "规则解析未抽取到岗位明细，待 AI/人工核验",
     "source": "generic",
     "update": "2026-12-16",
     "deadline": null,
@@ -1108,21 +1068,21 @@
       "n": "罗氏",
       "type": "外企药企",
       "industry": "制药/诊断",
-      "recruit": "校招",
+      "recruit": "实习",
       "target": "2027届",
       "city": null,
       "roles": [],
       "link": "https://careers.roche.com/global/en",
-      "notice": "规则解析未抽取到岗位明细，待 AI/人工核验",
+      "notice": "页面仅提及学徒、实习或项目等学生与毕业生机会，未列出具体岗位名称、城市或截止日期",
       "source": "generic",
-      "update": "2026-12-15",
+      "update": "2026-12-16",
       "deadline": null,
       "status": "待核验",
       "progress": "",
       "sourceUrl": "https://careers.roche.com/global/en",
       "sourceType": "generic",
-      "lastVerifiedAt": "2026-12-15",
-      "firstSeen": "2026-12-15",
+      "lastVerifiedAt": "2026-12-16",
+      "firstSeen": "2026-12-16",
       "credibility": "verified"
     }
   },
@@ -1141,7 +1101,7 @@
       "China Sailing Medical Representative Intern Program"
     ],
     "link": "https://www.novartis.com/careers/early-careers/students",
-    "notice": "页面为诺华Students实习项目介绍；US项目注明仅限美国大学生，招聘日历为12月至2月；China Sailing Medical Representative Intern Program工作地点为中国，页面未明确城市",
+    "notice": "页面为诺华Students实习项目介绍；US项目注明仅限美国大学生，招聘日历为12月至2月；China Sailing Medical Representative Intern Program工作地为中国，页面未明确城市",
     "source": "generic",
     "update": "2026-12-16",
     "deadline": null,
@@ -1167,16 +1127,16 @@
         "China Sailing Medical Representative Intern Program"
       ],
       "link": "https://www.novartis.com/careers/early-careers/students",
-      "notice": "页面未提供具体岗位链接；US Sales Internship Program 地点为 US - Remote，其余美国项目地点为 East Hanover, NJ；仅限美国大学生申请；招聘日历为 December - February；China Sailing Medical Representative Intern Program 地点为中国",
+      "notice": "页面为诺华Students实习项目介绍；US项目注明仅限美国大学生，招聘日历为12月至2月；China Sailing Medical Representative Intern Program工作地点为中国，页面未明确城市",
       "source": "generic",
-      "update": "2026-12-15",
+      "update": "2026-12-16",
       "deadline": null,
       "status": "待核验",
       "progress": "",
       "sourceUrl": "https://www.novartis.com/careers/early-careers/students",
       "sourceType": "generic",
-      "lastVerifiedAt": "2026-12-15",
-      "firstSeen": "2026-12-15",
+      "lastVerifiedAt": "2026-12-16",
+      "firstSeen": "2026-12-16",
       "credibility": "verified"
     }
   },
@@ -1200,27 +1160,7 @@
     "lastVerifiedAt": "2026-12-16",
     "firstSeen": "2026-12-16",
     "credibility": "verified",
-    "_prev": {
-      "n": "默沙东",
-      "type": "外企药企",
-      "industry": "疫苗/创新药",
-      "recruit": "校招",
-      "target": "2027届",
-      "city": null,
-      "roles": [],
-      "link": "https://jobs.msd.com/cn/zh/",
-      "notice": "规则解析未抽取到岗位明细，待 AI/人工核验",
-      "source": "generic",
-      "update": "2026-12-15",
-      "deadline": null,
-      "status": "待核验",
-      "progress": "",
-      "sourceUrl": "https://jobs.msd.com/cn/zh/",
-      "sourceType": "generic",
-      "lastVerifiedAt": "2026-12-15",
-      "firstSeen": "2026-12-15",
-      "credibility": "verified"
-    }
+    "_prev": null
   },
   {
     "n": "信达生物",
@@ -1242,27 +1182,7 @@
     "lastVerifiedAt": "2026-12-16",
     "firstSeen": "2026-12-16",
     "credibility": "verified",
-    "_prev": {
-      "n": "信达生物",
-      "type": "创新药Biotech",
-      "industry": "肿瘤/自免/代谢",
-      "recruit": "校招",
-      "target": "2027届",
-      "city": null,
-      "roles": [],
-      "link": "https://campus.51job.com/Innovent2026/",
-      "notice": "规则解析未抽取到岗位明细，待 AI/人工核验",
-      "source": "generic",
-      "update": "2026-12-15",
-      "deadline": null,
-      "status": "待核验",
-      "progress": "",
-      "sourceUrl": "https://campus.51job.com/Innovent2026/",
-      "sourceType": "generic",
-      "lastVerifiedAt": "2026-12-15",
-      "firstSeen": "2026-12-15",
-      "credibility": "verified"
-    }
+    "_prev": null
   },
   {
     "n": "诺和诺德",
@@ -1284,27 +1204,7 @@
     "lastVerifiedAt": "2026-12-16",
     "firstSeen": "2026-12-16",
     "credibility": "verified",
-    "_prev": {
-      "n": "诺和诺德",
-      "type": "外企药企",
-      "industry": "糖尿病/肥胖",
-      "recruit": "校招",
-      "target": "2027届",
-      "city": null,
-      "roles": [],
-      "link": "https://www.novonordisk.com.cn/",
-      "notice": "规则解析未抽取到岗位明细，待 AI/人工核验",
-      "source": "generic",
-      "update": "2026-12-15",
-      "deadline": null,
-      "status": "待核验",
-      "progress": "",
-      "sourceUrl": "https://www.novonordisk.com.cn/",
-      "sourceType": "generic",
-      "lastVerifiedAt": "2026-12-15",
-      "firstSeen": "2026-12-15",
-      "credibility": "verified"
-    }
+    "_prev": null
   },
   {
     "n": "复星医药",
@@ -1326,27 +1226,7 @@
     "lastVerifiedAt": "2026-12-16",
     "firstSeen": "2026-12-16",
     "credibility": "verified",
-    "_prev": {
-      "n": "复星医药",
-      "type": "综合药企",
-      "industry": "创新药/器械/服务",
-      "recruit": "校招",
-      "target": "2027届",
-      "city": null,
-      "roles": [],
-      "link": "https://fosun.zhaopin.com/",
-      "notice": "页面仅显示“复星2027届校园招聘”，未列出具体岗位、城市、截止日期或链接",
-      "source": "generic",
-      "update": "2026-12-15",
-      "deadline": null,
-      "status": "待核验",
-      "progress": "",
-      "sourceUrl": "https://fosun.zhaopin.com/",
-      "sourceType": "generic",
-      "lastVerifiedAt": "2026-12-15",
-      "firstSeen": "2026-12-15",
-      "credibility": "verified"
-    }
+    "_prev": null
   },
   {
     "n": "君实生物",
@@ -1368,27 +1248,7 @@
     "lastVerifiedAt": "2026-12-16",
     "firstSeen": "2026-12-16",
     "credibility": "verified",
-    "_prev": {
-      "n": "君实生物",
-      "type": "创新药Biotech",
-      "industry": "肿瘤/自免",
-      "recruit": "校招",
-      "target": "2027届",
-      "city": null,
-      "roles": [],
-      "link": "https://junshibiosciences.zhiye.com/campus/jobs",
-      "notice": "规则解析未抽取到岗位明细，待 AI/人工核验",
-      "source": "generic",
-      "update": "2026-12-15",
-      "deadline": null,
-      "status": "待核验",
-      "progress": "",
-      "sourceUrl": "https://junshibiosciences.zhiye.com/campus/jobs",
-      "sourceType": "generic",
-      "lastVerifiedAt": "2026-12-15",
-      "firstSeen": "2026-12-15",
-      "credibility": "verified"
-    }
+    "_prev": null
   },
   {
     "n": "勃林格殷格翰",
@@ -1410,27 +1270,7 @@
     "lastVerifiedAt": "2026-12-16",
     "firstSeen": "2026-12-16",
     "credibility": "verified",
-    "_prev": {
-      "n": "勃林格殷格翰",
-      "type": "外企药企",
-      "industry": "人药/动物保健",
-      "recruit": "校招",
-      "target": "2027届",
-      "city": null,
-      "roles": [],
-      "link": "https://www.boehringer-ingelheim.cn/careers/jobs",
-      "notice": "规则解析未抽取到岗位明细，待 AI/人工核验",
-      "source": "generic",
-      "update": "2026-12-15",
-      "deadline": null,
-      "status": "待核验",
-      "progress": "",
-      "sourceUrl": "https://www.boehringer-ingelheim.cn/careers/jobs",
-      "sourceType": "generic",
-      "lastVerifiedAt": "2026-12-15",
-      "firstSeen": "2026-12-15",
-      "credibility": "verified"
-    }
+    "_prev": null
   },
   {
     "n": "礼来",
@@ -1452,27 +1292,7 @@
     "lastVerifiedAt": "2026-12-16",
     "firstSeen": "2026-12-16",
     "credibility": "verified",
-    "_prev": {
-      "n": "礼来",
-      "type": "外企药企",
-      "industry": "糖尿病/肿瘤",
-      "recruit": "校招",
-      "target": "2027届",
-      "city": null,
-      "roles": [],
-      "link": "https://careers.lilly.com/",
-      "notice": "页面为反爬验证页（Just a moment... Enable JavaScript and cookies to continue），未包含任何招聘岗位信息",
-      "source": "generic",
-      "update": "2026-12-15",
-      "deadline": null,
-      "status": "待核验",
-      "progress": "",
-      "sourceUrl": "https://careers.lilly.com/",
-      "sourceType": "generic",
-      "lastVerifiedAt": "2026-12-15",
-      "firstSeen": "2026-12-15",
-      "credibility": "verified"
-    }
+    "_prev": null
   },
   {
     "n": "强生",
@@ -1494,26 +1314,6 @@
     "lastVerifiedAt": "2026-12-16",
     "firstSeen": "2026-12-16",
     "credibility": "verified",
-    "_prev": {
-      "n": "强生",
-      "type": "综合医疗",
-      "industry": "创新药/医疗器械",
-      "recruit": "校招",
-      "target": "2027届",
-      "city": null,
-      "roles": [],
-      "link": "https://www.jnj.com/",
-      "notice": "规则解析未抽取到岗位明细，待 AI/人工核验",
-      "source": "generic",
-      "update": "2026-12-15",
-      "deadline": null,
-      "status": "待核验",
-      "progress": "",
-      "sourceUrl": "https://www.jnj.com/",
-      "sourceType": "generic",
-      "lastVerifiedAt": "2026-12-15",
-      "firstSeen": "2026-12-15",
-      "credibility": "verified"
-    }
+    "_prev": null
   }
 ]
