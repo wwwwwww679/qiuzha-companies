@@ -960,9 +960,9 @@
     "industry": "生物制药",
     "recruit": "校招",
     "target": "2027届",
-    "city": "广州市",
+    "city": "成都",
     "roles": [
-      "疫苗事业部-医学信息沟通代表 广州"
+      "R&D - Head of R&D Hub China -CD"
     ],
     "link": "https://jobs.sanofi.cn/zh-hans/china",
     "notice": "",
@@ -982,9 +982,9 @@
       "industry": "生物制药",
       "recruit": "校招",
       "target": "2027届",
-      "city": "广州市",
+      "city": "南京",
       "roles": [
-        "特药事业部 医学信息沟通代表 武汉"
+        "Medical Information Communication Repres"
       ],
       "link": "https://jobs.sanofi.cn/zh-hans/china",
       "notice": "",
@@ -1020,27 +1020,7 @@
     "lastVerifiedAt": "2026-12-29",
     "firstSeen": "2026-12-29",
     "credibility": "verified",
-    "_prev": {
-      "n": "IQVIA艾昆纬",
-      "type": "CRO/咨询",
-      "industry": "临床研发/咨询",
-      "recruit": "校招",
-      "target": "2027届",
-      "city": null,
-      "roles": [],
-      "link": "https://careersite.tupu360.com/iqvia",
-      "notice": "规则解析未抽取到岗位明细，待 AI/人工核验",
-      "source": "tupu360",
-      "update": "2026-12-27",
-      "deadline": null,
-      "status": "待核验",
-      "progress": "",
-      "sourceUrl": "https://careersite.tupu360.com/iqvia",
-      "sourceType": "tupu360",
-      "lastVerifiedAt": "2026-12-27",
-      "firstSeen": "2026-12-27",
-      "credibility": "verified"
-    }
+    "_prev": null
   },
   {
     "n": "辉瑞",
@@ -1062,27 +1042,7 @@
     "lastVerifiedAt": "2026-12-29",
     "firstSeen": "2026-12-29",
     "credibility": "verified",
-    "_prev": {
-      "n": "辉瑞",
-      "type": "外企药企",
-      "industry": "创新药/疫苗",
-      "recruit": "校招",
-      "target": "2027届",
-      "city": null,
-      "roles": [],
-      "link": "https://pfizer.com.cn/zh-hans/careers-cn",
-      "notice": "规则解析未抽取到岗位明细，待 AI/人工核验",
-      "source": "generic",
-      "update": "2026-12-27",
-      "deadline": null,
-      "status": "待核验",
-      "progress": "",
-      "sourceUrl": "https://pfizer.com.cn/zh-hans/careers-cn",
-      "sourceType": "generic",
-      "lastVerifiedAt": "2026-12-27",
-      "firstSeen": "2026-12-27",
-      "credibility": "verified"
-    }
+    "_prev": null
   },
   {
     "n": "罗氏",
@@ -1104,27 +1064,7 @@
     "lastVerifiedAt": "2026-12-29",
     "firstSeen": "2026-12-29",
     "credibility": "verified",
-    "_prev": {
-      "n": "罗氏",
-      "type": "外企药企",
-      "industry": "制药/诊断",
-      "recruit": "校招",
-      "target": "2027届",
-      "city": null,
-      "roles": [],
-      "link": "https://careers.roche.com/global/en",
-      "notice": "规则解析未抽取到岗位明细，待 AI/人工核验",
-      "source": "generic",
-      "update": "2026-12-27",
-      "deadline": null,
-      "status": "待核验",
-      "progress": "",
-      "sourceUrl": "https://careers.roche.com/global/en",
-      "sourceType": "generic",
-      "lastVerifiedAt": "2026-12-27",
-      "firstSeen": "2026-12-27",
-      "credibility": "verified"
-    }
+    "_prev": null
   },
   {
     "n": "诺华",
@@ -1135,7 +1075,7 @@
     "city": null,
     "roles": [],
     "link": "https://www.novartis.com/careers/early-careers/students",
-    "notice": "页面为反爬验证页（Just a moment... Enable JavaScript and cookies to continue），未出现任何岗位信息",
+    "notice": "页面仅显示“Just a moment... Enable JavaScript and cookies to continue”，未出现任何岗位信息",
     "source": "generic",
     "update": "2026-12-29",
     "deadline": null,
@@ -1155,16 +1095,16 @@
       "city": null,
       "roles": [],
       "link": "https://www.novartis.com/careers/early-careers/students",
-      "notice": "页面仅显示“Just a moment... Enable JavaScript and cookies to continue”，未出现任何岗位信息",
+      "notice": "页面为反爬验证页（Just a moment... Enable JavaScript and cookies to continue），未出现任何岗位信息",
       "source": "generic",
-      "update": "2026-12-27",
+      "update": "2026-12-29",
       "deadline": null,
       "status": "待核验",
       "progress": "",
       "sourceUrl": "https://www.novartis.com/careers/early-careers/students",
       "sourceType": "generic",
-      "lastVerifiedAt": "2026-12-27",
-      "firstSeen": "2026-12-27",
+      "lastVerifiedAt": "2026-12-29",
+      "firstSeen": "2026-12-29",
       "credibility": "verified"
     }
   },
@@ -1188,27 +1128,7 @@
     "lastVerifiedAt": "2026-12-29",
     "firstSeen": "2026-12-29",
     "credibility": "verified",
-    "_prev": {
-      "n": "默沙东",
-      "type": "外企药企",
-      "industry": "疫苗/创新药",
-      "recruit": "校招",
-      "target": "2027届",
-      "city": null,
-      "roles": [],
-      "link": "https://jobs.msd.com/cn/zh/",
-      "notice": "规则解析未抽取到岗位明细，待 AI/人工核验",
-      "source": "generic",
-      "update": "2026-12-27",
-      "deadline": null,
-      "status": "待核验",
-      "progress": "",
-      "sourceUrl": "https://jobs.msd.com/cn/zh/",
-      "sourceType": "generic",
-      "lastVerifiedAt": "2026-12-27",
-      "firstSeen": "2026-12-27",
-      "credibility": "verified"
-    }
+    "_prev": null
   },
   {
     "n": "信达生物",
@@ -1252,27 +1172,7 @@
     "lastVerifiedAt": "2026-12-29",
     "firstSeen": "2026-12-29",
     "credibility": "verified",
-    "_prev": {
-      "n": "诺和诺德",
-      "type": "外企药企",
-      "industry": "糖尿病/肥胖",
-      "recruit": "校招",
-      "target": "2027届",
-      "city": null,
-      "roles": [],
-      "link": "https://www.novonordisk.com.cn/",
-      "notice": "规则解析未抽取到岗位明细，待 AI/人工核验",
-      "source": "generic",
-      "update": "2026-12-27",
-      "deadline": null,
-      "status": "待核验",
-      "progress": "",
-      "sourceUrl": "https://www.novonordisk.com.cn/",
-      "sourceType": "generic",
-      "lastVerifiedAt": "2026-12-27",
-      "firstSeen": "2026-12-27",
-      "credibility": "verified"
-    }
+    "_prev": null
   },
   {
     "n": "复星医药",
@@ -1294,27 +1194,7 @@
     "lastVerifiedAt": "2026-12-29",
     "firstSeen": "2026-12-29",
     "credibility": "verified",
-    "_prev": {
-      "n": "复星医药",
-      "type": "综合药企",
-      "industry": "创新药/器械/服务",
-      "recruit": "校招",
-      "target": "2027届",
-      "city": null,
-      "roles": [],
-      "link": "https://fosun.zhaopin.com/",
-      "notice": "页面仅显示“复星2027届校园招聘”，未列出具体岗位、城市、截止日期或链接",
-      "source": "generic",
-      "update": "2026-12-27",
-      "deadline": null,
-      "status": "待核验",
-      "progress": "",
-      "sourceUrl": "https://fosun.zhaopin.com/",
-      "sourceType": "generic",
-      "lastVerifiedAt": "2026-12-27",
-      "firstSeen": "2026-12-27",
-      "credibility": "verified"
-    }
+    "_prev": null
   },
   {
     "n": "君实生物",
@@ -1336,27 +1216,7 @@
     "lastVerifiedAt": "2026-12-29",
     "firstSeen": "2026-12-29",
     "credibility": "verified",
-    "_prev": {
-      "n": "君实生物",
-      "type": "创新药Biotech",
-      "industry": "肿瘤/自免",
-      "recruit": "校招",
-      "target": "2027届",
-      "city": null,
-      "roles": [],
-      "link": "https://junshibiosciences.zhiye.com/campus/jobs",
-      "notice": "规则解析未抽取到岗位明细，待 AI/人工核验",
-      "source": "generic",
-      "update": "2026-12-27",
-      "deadline": null,
-      "status": "待核验",
-      "progress": "",
-      "sourceUrl": "https://junshibiosciences.zhiye.com/campus/jobs",
-      "sourceType": "generic",
-      "lastVerifiedAt": "2026-12-27",
-      "firstSeen": "2026-12-27",
-      "credibility": "verified"
-    }
+    "_prev": null
   },
   {
     "n": "勃林格殷格翰",
@@ -1378,27 +1238,7 @@
     "lastVerifiedAt": "2026-12-29",
     "firstSeen": "2026-12-29",
     "credibility": "verified",
-    "_prev": {
-      "n": "勃林格殷格翰",
-      "type": "外企药企",
-      "industry": "人药/动物保健",
-      "recruit": "校招",
-      "target": "2027届",
-      "city": null,
-      "roles": [],
-      "link": "https://www.boehringer-ingelheim.cn/careers/jobs",
-      "notice": "页面返回502 Bad Gateway，未包含任何招聘信息",
-      "source": "generic",
-      "update": "2026-12-27",
-      "deadline": null,
-      "status": "待核验",
-      "progress": "",
-      "sourceUrl": "https://www.boehringer-ingelheim.cn/careers/jobs",
-      "sourceType": "generic",
-      "lastVerifiedAt": "2026-12-27",
-      "firstSeen": "2026-12-27",
-      "credibility": "verified"
-    }
+    "_prev": null
   },
   {
     "n": "礼来",
@@ -1409,7 +1249,7 @@
     "city": null,
     "roles": [],
     "link": "https://careers.lilly.com/",
-    "notice": "页面仅显示“Just a moment... Enable JavaScript and cookies to continue”，未出现任何岗位信息",
+    "notice": "规则解析未抽取到岗位明细，待 AI/人工核验",
     "source": "generic",
     "update": "2026-12-29",
     "deadline": null,
@@ -1429,16 +1269,16 @@
       "city": null,
       "roles": [],
       "link": "https://careers.lilly.com/",
-      "notice": "规则解析未抽取到岗位明细，待 AI/人工核验",
+      "notice": "页面仅显示“Just a moment... Enable JavaScript and cookies to continue”，未出现任何岗位信息",
       "source": "generic",
-      "update": "2026-12-27",
+      "update": "2026-12-29",
       "deadline": null,
       "status": "待核验",
       "progress": "",
       "sourceUrl": "https://careers.lilly.com/",
       "sourceType": "generic",
-      "lastVerifiedAt": "2026-12-27",
-      "firstSeen": "2026-12-27",
+      "lastVerifiedAt": "2026-12-29",
+      "firstSeen": "2026-12-29",
       "credibility": "verified"
     }
   },
@@ -1462,27 +1302,7 @@
     "lastVerifiedAt": "2026-12-29",
     "firstSeen": "2026-12-29",
     "credibility": "verified",
-    "_prev": {
-      "n": "强生",
-      "type": "综合医疗",
-      "industry": "创新药/医疗器械",
-      "recruit": "校招",
-      "target": "2027届",
-      "city": null,
-      "roles": [],
-      "link": "https://www.jnj.com/",
-      "notice": "规则解析未抽取到岗位明细，待 AI/人工核验",
-      "source": "generic",
-      "update": "2026-12-27",
-      "deadline": null,
-      "status": "待核验",
-      "progress": "",
-      "sourceUrl": "https://www.jnj.com/",
-      "sourceType": "generic",
-      "lastVerifiedAt": "2026-12-27",
-      "firstSeen": "2026-12-27",
-      "credibility": "verified"
-    }
+    "_prev": null
   },
   {
     "n": "信达生物制药集团",
@@ -1493,7 +1313,7 @@
     "city": null,
     "roles": [],
     "link": "https://campus.51job.com/Innovent2026/",
-    "notice": "页面仅出现标题“信达生物制药集团2026校园招聘”，未列出具体岗位、城市或截止日期",
+    "notice": "页面仅显示标题“信达生物制药集团2026校园招聘”，未出现具体岗位、城市或截止日期",
     "source": "generic",
     "update": "2026-12-29",
     "deadline": null,
@@ -1515,14 +1335,14 @@
       "link": "https://campus.51job.com/Innovent2026/",
       "notice": "页面仅出现标题“信达生物制药集团2026校园招聘”，未列出具体岗位、城市或截止日期",
       "source": "generic",
-      "update": "2026-12-27",
+      "update": "2026-12-29",
       "deadline": null,
       "status": "待核验",
       "progress": "",
       "sourceUrl": "https://campus.51job.com/Innovent2026/",
       "sourceType": "generic",
-      "lastVerifiedAt": "2026-12-27",
-      "firstSeen": "2026-12-27",
+      "lastVerifiedAt": "2026-12-29",
+      "firstSeen": "2026-12-29",
       "credibility": "verified"
     }
   }
