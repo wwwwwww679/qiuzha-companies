@@ -4,7 +4,25 @@
     "sourceUrl": "https://jobs.sanofi.cn/zh-hans/china",
     "status": "待核验",
     "roles": [
-      "特药事业部 医学信息沟通代表"
+      "医学信息沟通代表"
+    ],
+    "pending": false
+  },
+  {
+    "n": "赛诺菲",
+    "sourceUrl": "https://jobs.sanofi.cn/zh-hans/china",
+    "status": "待核验",
+    "roles": [
+      "DBU-Commercial Intern-Chengdu"
+    ],
+    "pending": false
+  },
+  {
+    "n": "赛诺菲",
+    "sourceUrl": "https://jobs.sanofi.cn/zh-hans/china",
+    "status": "待核验",
+    "roles": [
+      "医学信息沟通代表"
     ],
     "pending": false
   },
@@ -32,24 +50,6 @@
     "status": "待核验",
     "roles": [
       "M&S-IFB-Contamination Control Manager"
-    ],
-    "pending": false
-  },
-  {
-    "n": "赛诺菲",
-    "sourceUrl": "https://jobs.sanofi.cn/zh-hans/china",
-    "status": "待核验",
-    "roles": [
-      "心血管和移植事业部-医学信息沟通代表-乌鲁木齐"
-    ],
-    "pending": false
-  },
-  {
-    "n": "赛诺菲",
-    "sourceUrl": "https://jobs.sanofi.cn/zh-hans/china",
-    "status": "待核验",
-    "roles": [
-      "SC Medical Information Communication Repres Shijiazhuang"
     ],
     "pending": false
   },
@@ -89,7 +89,14 @@
     "pending": false
   },
   {
-    "n": "信达生物制药集团",
+    "n": "百济神州",
+    "sourceUrl": "https://app.mokahr.com/campus-recruitment/beigene/98935",
+    "status": "待核验",
+    "roles": [],
+    "pending": false
+  },
+  {
+    "n": "信达生物",
     "sourceUrl": "https://campus.51job.com/Innovent2026/",
     "status": "待核验",
     "roles": [],
